@@ -38,7 +38,7 @@
 ```diff
 @@ riffspin @@
 + New name, was PolyBall.
-+ v0.11.0 is out, 28 Dec.
++ v0.11.0 on Play, 28 Dec.
 + Browser boot freeze:
 + 9.2 s down to 5.7 s.
 + Windows build: 32 MB lighter.
@@ -98,9 +98,9 @@ I wrote Center Point, the control plane, in Rust on Actix Web: a REST API that m
 
 <a href="https://abdaishere.com/prints/"><img alt="Off the bed: twelve things I printed on my K1 Max, one 3D render per slot, like an inventory in a game. Among them an 84 cm baseball bat, a Panamera in 44 slices, an arch trophy and Monitor Buddy on its keyboard dock. The title prints itself, layer by layer." src="readme/card-prints-v6.svg" width="100%"></a>
 
-Twelve things so far, one per slot, on a Creality K1 Max. Eleven are my own designs, most of them drawn in code with CadQuery: [an 84 cm baseball bat](https://abdaishere.com/prints/bat/) off a 30 cm printer, [a Panamera in 44 slices](https://abdaishere.com/prints/panamera-sculpture/), [an arch trophy](https://abdaishere.com/prints/arch-trophy/), [gel blaster parts measured from phone photos](https://abdaishere.com/prints/blaster/) and a phone holder that failed. The twelfth is [a toy AK](https://abdaishere.com/prints/ak-toy/), [stefano353's model](https://makerworld.com/en/models/2269450) ([CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)).
+Twelve things so far, one per slot, on a Creality K1 Max. Eleven are my own designs, most of them drawn in code with CadQuery: [an 84 cm baseball bat](https://abdaishere.com/prints/bat/) off a 30 cm printer, [a Panamera in 44 slices](https://abdaishere.com/prints/panamera-sculpture/), [an arch trophy](https://abdaishere.com/prints/arch-trophy/), [gel blaster parts measured from phone photos](https://abdaishere.com/prints/blaster/) and a phone holder that failed. The twelfth is [a toy AK](https://abdaishere.com/prints/ak-toy/), [stefano353's model](https://makerworld.com/en/models/2269450), whose page was taken down since ([CC BY-NC-SA](https://creativecommons.org/share-your-work/cclicenses/)).
 
-The printer's own log since 4 October: 182 prints started, 141 finished, 332 hours, about 7.5 kg of plastic. All twelve are on [the prints page](https://abdaishere.com/prints/).
+The printer's own log, 4 October to 29 December: 182 prints started, 141 finished, 332 hours, about 7.5 kg of plastic. All twelve are on [the prints page](https://abdaishere.com/prints/).
 
 They live on [abdaishere.com](https://abdaishere.com), my site, my own design and build in HTML, CSS and JavaScript, no framework.
 
