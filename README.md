@@ -1,20 +1,20 @@
-<a href="https://abdaishere.com"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/header-dark.svg"><img alt="Abdallah El Belkasy: games, gadgets and 3D prints. Next to the name, a run of PolyBall, the rhythm game I made: the ring turns, each ball lands on its own colour, and every catch adds a note." src="readme/header-light.svg" width="100%"></picture></a>
+<a href="https://abdaishere.com"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/header-dark.svg"><img alt="Abdallah El Belkasy: games, gadgets and 3D prints. Next to the name, a run of Riffspin, the rhythm game I made: the ring turns, each ball lands on its own colour, and every catch adds a note." src="readme/header-light.svg" width="100%"></picture></a>
 
 <p align="center">
-<a href="https://abdaishere.com/polyball/play/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/btn-play-dark.svg"><img alt="Play PolyBall in your browser" src="readme/btn-play-light.svg" height="40"></picture></a>
+<a href="https://abdaishere.com/riffspin/play/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/btn-play-v6-dark.svg"><img alt="Play Riffspin in your browser" src="readme/btn-play-v6-light.svg" height="40"></picture></a>
 <a href="https://github.com/Abdaishere/monitor-buddy/releases/tag/v1.0.0"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/btn-buddy-v4e-dark.svg"><img alt="Monitor Buddy v1.0.0, the release" src="readme/btn-buddy-v4e-light.svg" height="40"></picture></a>
 <a href="https://abdaishere.com"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/btn-site-dark.svg"><img alt="My site, abdaishere.com" src="readme/btn-site-light.svg" height="40"></picture></a>
 </p>
 
-<p align="center"><b>I'm Abdallah (AbdA), in Dubai. I make games, desk gadgets and 3D prints for fun.</b><br>Up there is a run of PolyBall, a rhythm game I made alone: free to play on Google Play and in your browser. Better with sound.</p>
+<p align="center"><b>I'm Abdallah (AbdA), in Dubai. I make games, desk gadgets and 3D prints for fun.</b><br>Up there is a run of Riffspin, a rhythm game I made alone: free to play on Google Play and in your browser. Better with sound.</p>
 
 ## Trophies
 
 <p align="center"><b>8 of 9 unlocked.</b> Six are here, three are in the scrap bin under them. Every card opens its proof.</p>
 
 <p align="center">
-<a href="https://abdaishere.com/polyball/#built"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/ach-v5d-synth-dark.svg"><img alt="Trophy: Music with zero music files. Every note in PolyBall, the rhythm game I made alone, is synthesised while you play: 16 instruments, up to 12 notes at once, and no music files ship with the game. Opens How it&#x27;s built on the PolyBall page." src="readme/ach-v5d-synth-light.svg" width="380"></picture></a>
-<a href="https://abdaishere.com/polyball/#built:~:text=The%20browser%20build%20was%20silent"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/ach-v5d-silent-dark.svg"><img alt="Trophy: Nobody noticed. PolyBall&#x27;s browser build was once silent, and nobody had noticed. Counting audio buffers had said everything was fine; a check that measures the real signal reaching the output caught it. The cause was an engine bug on the web export. Opens that part of How it&#x27;s built on the PolyBall page." src="readme/ach-v5d-silent-light.svg" width="380"></picture></a>
+<a href="https://abdaishere.com/riffspin/#built"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/ach-v6-synth-dark.svg"><img alt="Trophy: Music with zero music files. Every note in Riffspin, the rhythm game I made alone, is synthesised while you play: 16 instruments, up to 12 notes at once, and no music files ship with the game. Opens How it&#x27;s built on the Riffspin page." src="readme/ach-v6-synth-light.svg" width="380"></picture></a>
+<a href="https://abdaishere.com/riffspin/#built:~:text=The%20browser%20build%20was%20silent"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/ach-v6-silent-dark.svg"><img alt="Trophy: Nobody noticed. Riffspin&#x27;s browser build was once silent, and nobody had noticed. Counting audio buffers had said everything was fine; a check that measures the real signal reaching the output caught it. The cause was an engine bug on the web export. Opens that part of How it&#x27;s built on the Riffspin page." src="readme/ach-v6-silent-light.svg" width="380"></picture></a>
 <a href="https://abdaishere.com/prints/monitor-buddy/#:~:text=passed%20every%20test%20and%20failed%20every%20real%20lock"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/ach-v5d-tests-dark.svg"><img alt="Trophy: Passed every test. My first screen lock detection in Monitor Buddy&#x27;s laptop helper passed every test and failed every real lock: GNOME&#x27;s own ScreenSaver.GetActive stays false when you lock with Super+Escape. Monitor Buddy is my fork of IdefixRC&#x27;s Monitor-Buddy. Opens that sentence in my write-up." src="readme/ach-v5d-tests-light.svg" width="380"></picture></a>
 <a href="https://github.com/Abdaishere/E-Jam/commits/7e70afe9d6740abc3b6a91b8c5a267fa6100cc45/Admin%20Client/e_jam_backend"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/ach-v5d-plane-dark.svg"><img alt="Trophy: Wrote the control plane. Center Point, the control plane of E-Jam, my graduation project, a test bench for network switches made by a team of five: a REST API in Rust on Actix Web. GitHub&#x27;s history of Center Point&#x27;s folder, pinned at commit 7e70afe, has 121 commits: 114 are mine (three of them merges of Dependabot&#x27;s pull requests) and the other 7 are Dependabot&#x27;s. I also built the Flutter admin app. Opens that history." src="readme/ach-v5d-plane-light.svg" width="380"></picture></a>
 <a href="https://abdaishere.com/prints/bat/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/ach-v5d-bat-dark.svg"><img alt="Trophy: A bat bigger than the printer. An 84 cm baseball bat in red PETG from a printer whose box is 30 cm on every side, printed upright in pieces on a steel rod: 22 h 20 min of printing, 8 prints started and 5 of them stopped. Opens the write-up." src="readme/ach-v5d-bat-light.svg" width="380"></picture></a>
@@ -23,7 +23,7 @@
 
 <div align="center">
 <details>
-<summary><b>Scrap bin</b>: 3 more, off the printer</summary>
+<summary><b>Scrap bin</b>: 3 more, off the same bed</summary>
 <br>
 <a href="https://abdaishere.com/prints/bat/#gap"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/ach-v5d-p97-dark.svg"><img alt="Trophy: 97%. On 12 Oct 2026 one plate of bat parts got to 97%, then the coupler came off its brim and the last layers went into the air as strings. The print was paused at 08:29. The coupler was sanded flat and kept. Opens that part of the write-up." src="readme/ach-v5d-p97-light.svg" width="380"></picture></a>
 <a href="https://abdaishere.com/prints/panamera-sculpture/#print"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/ach-v5d-supports-dark.svg"><img alt="Trophy: 44,275. That is how many support moves the slicer wanted for my Panamera sculpture, almost all of them inside the wheel arches. I redrew it so that nothing needs support. 44 slices, eight versions drawn in code. Opens that part of the write-up." src="readme/ach-v5d-supports-light.svg" width="380"></picture></a>
@@ -36,9 +36,9 @@
 ## Patch notes
 
 ```diff
-@@ polyball @@
-+ On Google Play: v0.10.11,
-+ release 19, 13 Nov.
+@@ riffspin @@
++ New name, was PolyBall.
++ v0.11.0 is out, 28 Dec.
 + Browser boot freeze:
 + 9.2 s down to 5.7 s.
 + Windows build: 32 MB lighter.
@@ -50,16 +50,16 @@
 
 ## Side quests
 
-<a href="https://abdaishere.com/polyball/play/"><img alt="PolyBall, a rhythm game I made alone. Every note you hear, you played. Live gameplay next to the home screen." src="readme/card-polyball.gif" width="100%"></a>
+<a href="https://abdaishere.com/riffspin/play/"><img alt="Riffspin, a rhythm game I made alone. Every note you hear, you played. Live gameplay next to the home screen." src="readme/card-riffspin.gif" width="100%"></a>
 
-I designed, built and released it alone. Closed source, free to play: on Google Play since November 2026, and in the browser with nothing to install.
+It was called PolyBall until v0.11.0, 28 December 2026. I designed, built and released it alone. Closed source, free to play: on Google Play since November 2026, and in the browser with nothing to install.
 
 - **The band joins as your streak grows.** Bass at 2, arpeggio at 5, lead at 8. Hit Fever and the whole screen turns gold. One miss and it all stops.
 - **Bots test it.** CI on GitHub Actions across six build targets, and bots play 24 runs per pass, missing on purpose.
 - **15 languages**, with the Arabic right-to-left layout covered by tests.
 - **Leaderboard** on Supabase (PostgreSQL), with a monthly cup and anti-cheat on the server.
 
-**PolyBall, any%: 19 releases in 55 days.** Splits from the [public releases page](https://github.com/Abdaishere/abdaishere.github.io/releases):
+**Any%: 19 releases in 55 days, back when it was called PolyBall.** Splits from the [public releases page](https://github.com/Abdaishere/abdaishere.github.io/releases):
 
 | Split | Release | Time |
 |:-:|:-|:-|
@@ -68,7 +68,7 @@ I designed, built and released it alone. Closed source, free to play: on Google 
 | 9 | v0.10.0 | day&nbsp;13<br><sub>2&nbsp;Oct&nbsp;2026</sub> |
 | 19 | v0.10.11, on Google Play | day&nbsp;55<br><sub>13&nbsp;Nov&nbsp;2026</sub> |
 
-**[Play it in your browser](https://abdaishere.com/polyball/play/)** · [Google Play](https://play.google.com/store/apps/details?id=com.polyball.game) · [How it's built](https://abdaishere.com/polyball/#built)
+**[Play it in your browser](https://abdaishere.com/riffspin/play/)** · [Google Play](https://play.google.com/store/apps/details?id=com.polyball.game) (still listed there as PolyBall) · [How it's built](https://abdaishere.com/riffspin/#built)
 
 <br>
 
@@ -96,9 +96,11 @@ I wrote Center Point, the control plane, in Rust on Actix Web: a REST API that m
 
 <br>
 
-<a href="https://abdaishere.com/prints/"><img alt="Off the printer: renders of three things I printed on my K1 Max: an 84 cm baseball bat, a Panamera in 44 slices on a red plate, and Monitor Buddy on its keyboard dock. The title prints itself, layer by layer." src="readme/card-prints-v4f.svg" width="100%"></a>
+<a href="https://abdaishere.com/prints/"><img alt="Off the bed: twelve things I printed on my K1 Max, one 3D render per slot, like an inventory in a game. Among them an 84 cm baseball bat, a Panamera in 44 slices, an arch trophy and Monitor Buddy on its keyboard dock. The title prints itself, layer by layer." src="readme/card-prints-v6.svg" width="100%"></a>
 
-I design the parts in code with CadQuery and print them on a Creality K1 Max, a box 30 cm on every side. So far: [an 84 cm baseball bat](https://abdaishere.com/prints/bat/), [a Panamera in 44 slices](https://abdaishere.com/prints/panamera-sculpture/) with two colours from one nozzle, [three gel blaster parts measured from phone photos](https://abdaishere.com/prints/blaster/) (the first trigger fit nowhere) and Monitor Buddy's dock. The tally on [the prints page](https://abdaishere.com/prints/): 4 projects, 37 h of plastic, 983 g, failed tries included.
+Twelve things so far, one per slot, on a Creality K1 Max. Eleven are my own designs, most of them drawn in code with CadQuery: [an 84 cm baseball bat](https://abdaishere.com/prints/bat/) off a 30 cm printer, [a Panamera in 44 slices](https://abdaishere.com/prints/panamera-sculpture/), [an arch trophy](https://abdaishere.com/prints/arch-trophy/), [gel blaster parts measured from phone photos](https://abdaishere.com/prints/blaster/) and a phone holder that failed. The twelfth is [a toy AK](https://abdaishere.com/prints/ak-toy/), [stefano353's model](https://makerworld.com/en/models/2269450) ([CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)).
+
+The printer's own log since 4 October: 182 prints started, 141 finished, 332 hours, about 7.5 kg of plastic. All twelve are on [the prints page](https://abdaishere.com/prints/).
 
 They live on [abdaishere.com](https://abdaishere.com), my site, my own design and build in HTML, CSS and JavaScript, no framework.
 
@@ -109,7 +111,7 @@ They live on [abdaishere.com](https://abdaishere.com), my site, my own design an
 | <code>K1&nbsp;Max</code> | A box 30 cm on every side. The bat is 84 cm. |
 | <code>M8&nbsp;steel&nbsp;rod</code> | 13 dirhams at a hardware shop. The bat's pieces sit on it. |
 | <code>ESP32-C6</code> | Drives a 1.47-inch touchscreen, 320 by 172 pixels. It has a face. |
-| <code>Godot&nbsp;4</code> | The engine under PolyBall. |
+| <code>Godot&nbsp;4</code> | The engine under Riffspin. |
 | <code>CadQuery</code> | Printed parts are designed in code. |
 | <code>A&nbsp;ruler</code> | 11 mm out. See the locked trophy. |
 
@@ -143,4 +145,4 @@ M84              ; motors off
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="readme/continue-dark.svg"><img alt="Continue? An arcade countdown." src="readme/continue-light.svg" width="380"></picture></p>
 
-<p align="center"><a href="https://abdaishere.com">abdaishere.com</a> · <a href="https://abdaishere.com/polyball/play/">Play PolyBall</a> · <a href="https://github.com/Abdaishere/monitor-buddy">Monitor Buddy</a> · <a href="https://www.linkedin.com/in/abdallahelbelkasy">LinkedIn</a></p>
+<p align="center"><a href="https://abdaishere.com">abdaishere.com</a> · <a href="https://abdaishere.com/riffspin/play/">Play Riffspin</a> · <a href="https://github.com/Abdaishere/monitor-buddy">Monitor Buddy</a> · <a href="https://www.linkedin.com/in/abdallahelbelkasy">LinkedIn</a></p>
