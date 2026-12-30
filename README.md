@@ -96,24 +96,19 @@ I wrote Center Point, the control plane, in Rust on Actix Web: a REST API that m
 
 <br>
 
-<a href="https://abdaishere.com/prints/"><img alt="Off the bed: twelve things I printed on my K1 Max, one 3D render per slot, like an inventory in a game. Among them an 84 cm baseball bat, a Panamera in 44 slices, an arch trophy and Monitor Buddy on its keyboard dock. The title prints itself, layer by layer." src="readme/card-prints-v6.svg" width="100%"></a>
+<a href="https://abdaishere.com/prints/"><img alt="Off the bed, an inventory of thirteen things I printed on my K1 Max, one 3D render per slot, like in a game. A big panel steps through them: an arch trophy, a toy AK, a gold and red crown, Monitor Buddy on its keyboard dock, an 84 cm baseball bat, a Panamera in 44 slices, a blaster trigger, a hairdryer holder, a bowl lid, table brackets, a projector stand, a phone speaker and a running holder that failed. 180+ prints started, 140+ finished." src="readme/card-prints-v7.svg" width="100%"></a>
 
-Twelve things so far, one per slot, on a Creality K1 Max. Eleven are my own designs, most of them drawn in code with CadQuery: [an 84 cm baseball bat](https://abdaishere.com/prints/bat/) off a 30 cm printer, [a Panamera in 44 slices](https://abdaishere.com/prints/panamera-sculpture/), [an arch trophy](https://abdaishere.com/prints/arch-trophy/), [gel blaster parts measured from phone photos](https://abdaishere.com/prints/blaster/) and a phone holder that failed. The twelfth is [a toy AK](https://abdaishere.com/prints/ak-toy/), [stefano353's model](https://makerworld.com/en/models/2269450), whose page was taken down since ([CC BY-NC-SA](https://creativecommons.org/share-your-work/cclicenses/)).
+Thirteen things so far, one per slot, on a Creality K1 Max. Eleven are my own designs, most of them drawn in code with CadQuery: [an 84 cm baseball bat](https://abdaishere.com/prints/bat/) off a 30 cm printer, [a Panamera in 44 slices](https://abdaishere.com/prints/panamera-sculpture/), [an arch trophy](https://abdaishere.com/prints/arch-trophy/), [gel blaster parts measured from phone photos](https://abdaishere.com/prints/blaster/) and a phone holder that failed.
 
-The printer's own log, 4 October to 29 December: 182 prints started, 141 finished, 332 hours, about 7.5 kg of plastic. All twelve are on [the prints page](https://abdaishere.com/prints/).
+The other two started with someone else's model. The crown is based on the one in Clash Royale, sized to fit my head, with a slot I added for swappable name plates (fan-made, not endorsed by Supercell, started from [\_travis.010\_'s model](https://makerworld.com/en/models/1420172)). [The toy AK](https://abdaishere.com/prints/ak-toy/) is [stefano353's model](https://makerworld.com/en/models/2269450), whose page was taken down since ([CC BY-NC-SA](https://creativecommons.org/share-your-work/cclicenses/)).
+
+The printer's own log, 4 October to 29 December: 182 prints started, 141 finished, 332 hours, about 7.5 kg of plastic. All thirteen are on [the prints page](https://abdaishere.com/prints/).
 
 They live on [abdaishere.com](https://abdaishere.com), my site, my own design and build in HTML, CSS and JavaScript, no framework.
 
-## Inventory
+<br>
 
-| Item | Stat |
-|:-|:-|
-| <code>K1&nbsp;Max</code> | A box 30 cm on every side. The bat is 84 cm. |
-| <code>M8&nbsp;steel&nbsp;rod</code> | 13 dirhams at a hardware shop. The bat's pieces sit on it. |
-| <code>ESP32-C6</code> | Drives a 1.47-inch touchscreen, 320 by 172 pixels. It has a face. |
-| <code>Godot&nbsp;4</code> | The engine under Riffspin. |
-| <code>CadQuery</code> | Printed parts are designed in code. |
-| <code>A&nbsp;ruler</code> | 11 mm out. See the locked trophy. |
+<img alt="Equipment, six slots. K1 Max, printer: a box 30 cm on every side, the bat is 84 cm. M8 steel rod: 13 dirhams, the bat's pieces sit on it. ESP32-C6, board: a 1.47-inch touchscreen, it has a face. Godot 4: the engine under Riffspin. CadQuery: printed parts are designed in code. A ruler, cursed: 11 mm out, see the locked trophy." src="readme/card-gear-v7.svg" width="100%">
 
 <details>
 <summary><b>Secret level</b></summary>
